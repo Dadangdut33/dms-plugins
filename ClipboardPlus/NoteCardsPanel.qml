@@ -4,6 +4,7 @@ import QtQuick.Layouts
 import qs.Common
 import qs.Widgets
 import qs.Services
+import qs.DCommon.Widgets
 
 Item {
     id: root
@@ -47,7 +48,7 @@ Item {
             anchors.centerIn: parent
             spacing: 16
 
-            DankIcon {
+            DIcon {
                 Layout.alignment: Qt.AlignHCenter
                 name: "sticky_note_2"
                 size: 64
@@ -71,7 +72,7 @@ Item {
                 opacity: 0.7
             }
 
-            DankButton {
+            DButton {
                 Layout.alignment: Qt.AlignHCenter
                 Layout.topMargin: 16
                 text: "Create Note"
@@ -117,7 +118,7 @@ Item {
             spacing: 8
 
             // Add note button
-            DankActionButton {
+            DActionButton {
                 width: 28
                 height: 28
                 iconName: "add"
@@ -148,7 +149,7 @@ Item {
             }
 
             // Note icon
-            DankIcon {
+            DIcon {
                 name: "sticky_note_2"
                 size: 16
                 color: Theme.surfaceVariantText

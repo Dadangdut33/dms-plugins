@@ -4,6 +4,7 @@ import Quickshell
 import qs.Common
 import qs.Widgets
 import qs.Services
+import qs.DCommon.Widgets
 
 Item {
     id: root
@@ -18,7 +19,7 @@ Item {
     implicitWidth: width
     implicitHeight: height
 
-    DankActionButton {
+    DActionButton {
         id: button
         anchors.fill: parent
 

@@ -3,6 +3,7 @@ import QtQuick.Layouts
 import qs.Common
 import qs.Widgets
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 
 PluginSettings {
     id: root
@@ -363,7 +364,7 @@ PluginSettings {
         width: parent.width
         height: 45 + Theme.spacingM
 
-        DankTabBar {
+        DTabBar {
             id: settingsTabBar
             width: Math.min(parent.width, 420)
             height: 45
@@ -535,7 +536,7 @@ PluginSettings {
                             Layout.fillWidth: true
                         }
 
-                        DankActionButton {
+                        DActionButton {
                             width: 26
                             height: 26
                             iconName: "keyboard_arrow_up"
@@ -545,7 +546,7 @@ PluginSettings {
                             onClicked: root.moveLayoutOrderItem(horizontalLayoutOrderModel, "horizontalLayoutOrder", delegateIndex, delegateIndex - 1)
                         }
 
-                        DankActionButton {
+                        DActionButton {
                             width: 26
                             height: 26
                             iconName: "keyboard_arrow_down"
@@ -684,7 +685,7 @@ PluginSettings {
             Row {
                 spacing: Theme.spacingS
 
-                DankActionButton {
+                DActionButton {
                     iconName: "restart_alt"
                     tooltipText: "Reset horizontal visualizer"
                     onClicked: root.resetVisualizerSettings("horizontalVisualizer")
@@ -966,7 +967,7 @@ PluginSettings {
                             Layout.fillWidth: true
                         }
 
-                        DankActionButton {
+                        DActionButton {
                             width: 26
                             height: 26
                             iconName: "keyboard_arrow_up"
@@ -976,7 +977,7 @@ PluginSettings {
                             onClicked: root.moveLayoutOrderItem(verticalLayoutOrderModel, "verticalLayoutOrder", delegateIndex, delegateIndex - 1)
                         }
 
-                        DankActionButton {
+                        DActionButton {
                             width: 26
                             height: 26
                             iconName: "keyboard_arrow_down"
@@ -1115,7 +1116,7 @@ PluginSettings {
             Row {
                 spacing: Theme.spacingS
 
-                DankActionButton {
+                DActionButton {
                     iconName: "restart_alt"
                     tooltipText: "Reset vertical visualizer"
                     onClicked: root.resetVisualizerSettings("verticalVisualizer")

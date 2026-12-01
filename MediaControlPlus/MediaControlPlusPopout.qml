@@ -8,6 +8,7 @@ import qs.Common
 import qs.Services
 import qs.Widgets
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 
 PopoutComponent {
     id: root
@@ -79,7 +80,7 @@ PopoutComponent {
     }
     Component.onDestruction: root.popoutClosed()
 
-    DankTooltipV2 {
+    DTooltipV2 {
         id: sharedTooltip
     }
 
@@ -391,7 +392,7 @@ PopoutComponent {
         border.width: 1
         opacity: enabledState ? 1 : 0.4
 
-        DankIcon {
+        DIcon {
             anchors.centerIn: parent
             name: buttonRoot.iconName
             size: 18
@@ -514,9 +515,9 @@ PopoutComponent {
                         width: 128
                         height: 128
 
-                        DankAlbumArt {
+                        MediaArtwork {
                             anchors.fill: parent
-                            activePlayer: root.activePlayer
+                            cornerRadius: width / 2
                             artUrl: root.effectiveArtworkUrl
                         }
                     }
@@ -621,7 +622,7 @@ PopoutComponent {
                     width: parent.width
                     spacing: 2
 
-                    DankSeekbar {
+                    DSeekbar {
                         width: parent.width
                         height: 20
                         activePlayer: root.activePlayer
@@ -667,7 +668,7 @@ PopoutComponent {
                             anchors.centerIn: parent
                             color: shuffleArea.containsMouse ? Qt.rgba(Theme.primary.r, Theme.primary.g, Theme.primary.b, 0.12) : "transparent"
 
-                            DankIcon {
+                            DIcon {
                                 anchors.centerIn: parent
                                 name: "shuffle"
                                 size: 20
@@ -699,7 +700,7 @@ PopoutComponent {
                             anchors.centerIn: parent
                             color: prevBtnArea.containsMouse ? Theme.withAlpha(Theme.surfaceContainerHigh, Theme.popupTransparency) : "transparent"
 
-                            DankIcon {
+                            DIcon {
                                 anchors.centerIn: parent
                                 name: "skip_previous"
                                 size: 24
@@ -727,7 +728,7 @@ PopoutComponent {
                             anchors.centerIn: parent
                             color: Theme.primary
 
-                            DankIcon {
+                            DIcon {
                                 anchors.centerIn: parent
                                 name: root.activePlayer && root.activePlayer.playbackState === MprisPlaybackState.Playing ? "pause" : "play_arrow"
                                 size: 28
@@ -766,7 +767,7 @@ PopoutComponent {
                             anchors.centerIn: parent
                             color: nextBtnArea.containsMouse ? Theme.withAlpha(Theme.surfaceContainerHigh, Theme.popupTransparency) : "transparent"
 
-                            DankIcon {
+                            DIcon {
                                 anchors.centerIn: parent
                                 name: "skip_next"
                                 size: 24
@@ -795,7 +796,7 @@ PopoutComponent {
                             anchors.centerIn: parent
                             color: repeatArea.containsMouse ? Qt.rgba(Theme.primary.r, Theme.primary.g, Theme.primary.b, 0.12) : "transparent"
 
-                            DankIcon {
+                            DIcon {
                                 anchors.centerIn: parent
                                 name: {
                                     if (!root.activePlayer)
@@ -845,7 +846,7 @@ PopoutComponent {
                 spacing: Theme.spacingM
                 visible: root.showNoPlayerNow
 
-                DankIcon {
+                DIcon {
                     name: "music_note"
                     size: Theme.iconSize * 3
                     color: Qt.rgba(Theme.surfaceText.r, Theme.surfaceText.g, Theme.surfaceText.b, 0.5)
@@ -1027,7 +1028,7 @@ PopoutComponent {
                                         spacing: Theme.spacingM
                                         width: parent.width - Theme.spacingM * 2
 
-                                        DankIcon {
+                                        DIcon {
                                             name: root.getAudioDeviceIcon(modelData)
                                             size: 20
                                             color: modelData === AudioService.sink ? Theme.primary : Theme.surfaceText
@@ -1134,7 +1135,7 @@ PopoutComponent {
                                         spacing: Theme.spacingM
                                         width: parent.width - Theme.spacingM * 2
 
-                                        DankIcon {
+                                        DIcon {
                                             name: "music_note"
                                             size: 20
                                             color: modelData === root.activePlayer ? Theme.primary : Theme.surfaceText

@@ -5,6 +5,7 @@ import Quickshell
 import qs.Common
 import qs.Services
 import qs.Widgets
+import qs.DCommon.Widgets
 
 Column {
     id: contentRoot
@@ -101,7 +102,7 @@ Column {
                 Row {
                     spacing: 4
                     Layout.alignment: Qt.AlignVCenter
-                    DankIcon {
+                    DIcon {
                         name: "dns"
                         size: contentRoot.compactHeader ? 14 : 16
                         color: contentRoot.widget.managementConnected ? Theme.primary : Theme.error
@@ -116,7 +117,7 @@ Column {
                 Row {
                     spacing: 4
                     Layout.alignment: Qt.AlignVCenter
-                    DankIcon {
+                    DIcon {
                         name: "wifi"
                         size: contentRoot.compactHeader ? 14 : 16
                         color: contentRoot.widget.signalConnected ? Theme.primary : Theme.error
@@ -134,7 +135,7 @@ Column {
                     Layout.fillWidth: true
                     Layout.alignment: Qt.AlignVCenter
 
-                    DankIcon {
+                    DIcon {
                         name: "language"
                         size: 14
                         color: Theme.surfaceVariantText
@@ -227,7 +228,7 @@ Column {
                                     anchors.margins: Theme.spacingM
                                     spacing: Theme.spacingM
 
-                                    DankIcon {
+                                    DIcon {
                                         name: contentRoot.widget.getConnectionIcon(peerData.connectionType)
                                         size: 20
                                         color: peerConnected ? Theme.primary : Theme.surfaceVariantText
@@ -347,7 +348,7 @@ Column {
                                             anchors.rightMargin: Theme.spacingM
                                             spacing: Theme.spacingM
 
-                                            DankIcon {
+                                            DIcon {
                                                 name: modelData.icon
                                                 size: 16
                                                 color: Theme.surfaceText

@@ -4,6 +4,7 @@ import QtQuick.Effects
 import QtQuick.Layouts
 import qs.Common
 import qs.Widgets
+import qs.DCommon.Widgets
 
 Rectangle {
     id: root
@@ -146,7 +147,7 @@ Rectangle {
                     Layout.preferredWidth: Math.round(24 * root.noteScale)
                     Layout.fillHeight: true
 
-                    DankIcon {
+                    DIcon {
                         anchors.centerIn: parent
                         name: "sticky_note_2"
                         size: Math.round(15 * root.noteScale)
@@ -239,7 +240,7 @@ Rectangle {
                         onTextChanged: root.scheduleSave()
                     }
                 }
-                DankActionButton {
+                DActionButton {
                     id: noteActionsButton
                     Layout.alignment: Qt.AlignVCenter
                     Layout.preferredWidth: width
@@ -352,7 +353,7 @@ Rectangle {
                 spacing: 6
                 visible: root.privacyBlurActive
 
-                DankIcon {
+                DIcon {
                     anchors.horizontalCenter: parent.horizontalCenter
                     name: "visibility_off"
                     size: Math.round(20 * root.noteScale)
@@ -386,7 +387,7 @@ Rectangle {
                     elide: Text.ElideRight
                 }
 
-                DankActionButton {
+                DActionButton {
                     width: Math.round(10 * root.noteScale)
                     height: Math.round(10 * root.noteScale)
                     iconSize: Math.round(10 * root.noteScale)
@@ -421,7 +422,7 @@ Rectangle {
             anchors.rightMargin: Theme.spacingM
             spacing: Theme.spacingS
 
-            DankIcon {
+            DIcon {
                 anchors.verticalCenter: parent.verticalCenter
                 name: actionRow.iconName
                 size: 16
