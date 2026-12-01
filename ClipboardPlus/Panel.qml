@@ -8,6 +8,7 @@ import qs.Common
 import qs.Modals.Common
 import qs.Widgets
 import qs.Services
+import qs.DCommon.Widgets
 
 Item {
     id: root
@@ -564,7 +565,7 @@ Item {
                     Layout.fillWidth: true
                 }
 
-                DankActionButton {
+                DActionButton {
                     iconName: "close"
                     tooltipText: "Close"
                     backgroundColor: Theme.surfaceContainerHigh
@@ -597,7 +598,7 @@ Item {
         x: root.panelMarginLeft + Math.max(0, (root.screenAvailableWidth - width) / 2)
         y: root.panelMarginTop + Math.max(0, (root.screenAvailableHeight - height) / 2)
 
-        DankActionButton {
+        DActionButton {
             visible: pluginApi?.pluginSettings?.showCloseButton ?? false
             anchors.top: parent.top
             anchors.right: parent.right
@@ -661,7 +662,7 @@ Item {
                         Layout.topMargin: -2 * 1
                     }
 
-                    DankActionButton {
+                    DActionButton {
                         iconName: "refresh"
                         tooltipText: "Refresh"
                         Layout.alignment: Qt.AlignVCenter
@@ -676,7 +677,7 @@ Item {
                         Layout.fillWidth: true
                     }
 
-                    DankActionButton {
+                    DActionButton {
                         iconName: "settings"
                         tooltipText: "Settings"
                         Layout.alignment: Qt.AlignVCenter
@@ -841,7 +842,7 @@ Item {
                                     }
                                 }
 
-                                DankActionButton {
+                                DActionButton {
                                     id: btnAll
                                     anchors.centerIn: parent
                                     focus: true
@@ -944,7 +945,7 @@ Item {
                                     }
                                 }
 
-                                DankActionButton {
+                                DActionButton {
                                     id: btnText
                                     anchors.centerIn: parent
                                     iconName: "format_align_left"
@@ -1045,7 +1046,7 @@ Item {
                                     }
                                 }
 
-                                DankActionButton {
+                                DActionButton {
                                     id: btnImage
                                     anchors.centerIn: parent
                                     iconName: "image"
@@ -1146,7 +1147,7 @@ Item {
                                     }
                                 }
 
-                                DankActionButton {
+                                DActionButton {
                                     id: btnColorFilter
                                     anchors.centerIn: parent
                                     iconName: "palette"
@@ -1247,7 +1248,7 @@ Item {
                                     }
                                 }
 
-                                DankActionButton {
+                                DActionButton {
                                     id: btnLink
                                     anchors.centerIn: parent
                                     iconName: "link"
@@ -1348,7 +1349,7 @@ Item {
                                     }
                                 }
 
-                                DankActionButton {
+                                DActionButton {
                                     id: btnCode
                                     anchors.centerIn: parent
                                     iconName: "code"
@@ -1449,7 +1450,7 @@ Item {
                                     }
                                 }
 
-                                DankActionButton {
+                                DActionButton {
                                     id: btnEmoji
                                     anchors.centerIn: parent
                                     iconName: "sentiment_satisfied"
@@ -1550,7 +1551,7 @@ Item {
                                     }
                                 }
 
-                                DankActionButton {
+                                DActionButton {
                                     id: btnFile
                                     anchors.centerIn: parent
                                     iconName: "description"
@@ -1630,7 +1631,7 @@ Item {
                         opacity: 0.5
                     }
 
-                    DankButton {
+                    DButton {
                         focus: true
                         text: "Clear All"
                         iconName: "delete"
@@ -2237,7 +2238,7 @@ Item {
                                             anchors.margins: innerPadding
                                             spacing: rowSpacing
 
-                                            DankIcon {
+                                            DIcon {
                                                 id: todoCheck
                                                 width: iconSize
                                                 height: iconSize
@@ -2255,7 +2256,7 @@ Item {
                                                 elide: Text.ElideNone
                                             }
 
-                                            DankActionButton {
+                                            DActionButton {
                                                 id: todoDeleteButton
                                                 visible: modelData.completed
                                                 width: buttonSize

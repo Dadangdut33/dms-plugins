@@ -7,6 +7,7 @@ import qs.Common
 import qs.Services
 import qs.Widgets
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 
 PluginComponent {
     id: root
@@ -396,7 +397,7 @@ PluginComponent {
         color: root.buttonBg(buttonArea.containsMouse, emphasized)
         opacity: enabledState ? 1 : 0.35
 
-        DankIcon {
+        DIcon {
             anchors.centerIn: parent
             name: buttonRoot.iconName
             size: emphasized ? Math.max(12, root.iconUnit - 8) : Math.max(11, root.iconUnit - 8)
@@ -432,7 +433,7 @@ PluginComponent {
         }
         opacity: enabledState ? 1 : 0.3
 
-        DankIcon {
+        DIcon {
             anchors.centerIn: parent
             name: buttonRoot.iconName
             size: buttonRoot.emphasized ? 14 : 12
@@ -478,7 +479,7 @@ PluginComponent {
             visible: root.horizontalVisualizerVisible
         }
 
-        DankIcon {
+        DIcon {
             anchors.centerIn: parent
             name: "music_note"
             size: 20
@@ -642,7 +643,7 @@ PluginComponent {
             visible: root.verticalVisualizerVisible
         }
 
-        DankIcon {
+        DIcon {
             anchors.centerIn: parent
             name: "music_note"
             size: 20
@@ -770,7 +771,7 @@ PluginComponent {
             color: prevArea.containsMouse ? BlurService.hoverColor(Theme.widgetBaseHoverColor) : "transparent"
             opacity: root.playerAvailable ? 1 : 0.35
 
-            DankIcon {
+            DIcon {
                 anchors.centerIn: parent
                 name: "skip_previous"
                 size: 14
@@ -796,7 +797,7 @@ PluginComponent {
             color: root.activePlayer && root.activePlayer.playbackState === MprisPlaybackState.Playing ? Theme.primary : Theme.primaryHover
             opacity: root.playerAvailable ? 1 : 0.3
 
-            DankIcon {
+            DIcon {
                 anchors.centerIn: parent
                 name: root.activePlayer && root.activePlayer.playbackState === MprisPlaybackState.Playing ? "pause" : "play_arrow"
                 size: 14
@@ -821,7 +822,7 @@ PluginComponent {
             color: nextArea.containsMouse ? BlurService.hoverColor(Theme.widgetBaseHoverColor) : "transparent"
             opacity: root.playerAvailable ? 1 : 0.35
 
-            DankIcon {
+            DIcon {
                 anchors.centerIn: parent
                 name: "skip_next"
                 size: 14

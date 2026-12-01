@@ -4,6 +4,7 @@ import QtQuick.Layouts
 import Quickshell
 import qs.Common
 import qs.Widgets
+import qs.DCommon.Widgets
 
 Rectangle {
     id: root
@@ -197,7 +198,7 @@ Rectangle {
                 anchors.margins: 8
                 spacing: 8
 
-                DankIcon {
+                DIcon {
                     name: root.typeIcon
                     size: 13
                     color: root.accentFgColor
@@ -213,7 +214,7 @@ Rectangle {
                     Layout.fillWidth: true
                 }
 
-                DankActionButton {
+                DActionButton {
                     id: todoButton
                     visible: root.enableTodoIntegration && !root.isImage
                     iconName: "playlist_add_check"
@@ -227,7 +228,7 @@ Rectangle {
                     }
                 }
 
-                DankActionButton {
+                DActionButton {
                     visible: !root.isPinned && (pluginApi?.pluginSettings?.pincardsEnabled ?? true)
                     iconName: "push_pin"
                     iconColor: root.accentFgColor
@@ -236,7 +237,7 @@ Rectangle {
                     onClicked: root.pinClicked()
                 }
 
-                DankActionButton {
+                DActionButton {
                     iconName: "delete"
                     iconColor: root.accentFgColor
                     backgroundColor: "transparent"

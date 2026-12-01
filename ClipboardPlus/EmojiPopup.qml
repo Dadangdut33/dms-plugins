@@ -5,6 +5,7 @@ import Quickshell
 import Quickshell.Wayland
 import qs.Common
 import qs.Widgets
+import qs.DCommon.Widgets
 
 PanelWindow {
     id: root
@@ -126,7 +127,7 @@ PanelWindow {
                     Layout.fillWidth: true
                 }
 
-                DankActionButton {
+                DActionButton {
                     iconName: "close"
                     tooltipText: "Close"
                     backgroundColor: Theme.surfaceContainerHigh

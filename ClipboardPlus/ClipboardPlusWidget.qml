@@ -5,6 +5,7 @@ import qs.Common
 import qs.Widgets
 import qs.Services
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 
 PluginComponent {
     id: root
@@ -247,7 +248,7 @@ PluginComponent {
             implicitWidth: icon.size
             implicitHeight: icon.size
 
-            DankIcon {
+            DIcon {
                 id: icon
                 anchors.centerIn: parent
                 name: "content_paste"
@@ -262,7 +263,7 @@ PluginComponent {
             implicitWidth: icon.size
             implicitHeight: icon.size
 
-            DankIcon {
+            DIcon {
                 id: icon
                 anchors.centerIn: parent
                 name: "content_paste"

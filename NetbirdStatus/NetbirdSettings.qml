@@ -6,6 +6,7 @@ import qs.Common
 import qs.Modules.Plugins
 import qs.Services
 import qs.Widgets
+import qs.DCommon.Widgets
 
 PluginSettings {
     id: root
@@ -135,7 +136,7 @@ PluginSettings {
                         anchors.verticalCenter: parent.verticalCenter
                     }
 
-                    DankSlider {
+                    DSlider {
                         id: refreshIntervalSlider
                         width: parent.width - 180 - Theme.spacingM - refreshIntervalValueText.width - Theme.spacingM
                         minimum: 1000
@@ -199,7 +200,7 @@ PluginSettings {
                         anchors.verticalCenter: parent.verticalCenter
                     }
 
-                    DankSlider {
+                    DSlider {
                         id: pingCountSlider
                         width: parent.width - 180 - Theme.spacingM - pingCountValueText.width - Theme.spacingM
                         minimum: 1
@@ -322,7 +323,7 @@ PluginSettings {
                         anchors.verticalCenter: parent.verticalCenter
                     }
 
-                    DankDropdown {
+                    DDropdown {
                         id: defaultActionDropdown
                         width: parent.width - 180 - Theme.spacingM
                         options: ["Copy IP", "SSH to host", "Ping host"]

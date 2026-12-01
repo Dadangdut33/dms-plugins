@@ -5,6 +5,7 @@ import qs.Common
 import Quickshell
 import qs.Modules.Plugins
 import qs.Widgets
+import qs.DCommon.Widgets
 
 PluginSettings {
     id: root
@@ -79,7 +80,7 @@ PluginSettings {
             border.width: 2
             anchors.verticalCenter: parent.verticalCenter
 
-            DankIcon {
+            DIcon {
                 anchors.centerIn: parent
                 name: "check"
                 size: 12
@@ -146,7 +147,7 @@ PluginSettings {
                 width: parent.width
                 spacing: Theme.spacingS
 
-                DankIcon {
+                DIcon {
                     anchors.verticalCenter: parent.verticalCenter
                     name: compactSetting.leftIcon
                     size: 16
@@ -340,7 +341,7 @@ PluginSettings {
         width: parent.width
         height: 45 + Theme.spacingM
 
-        DankTabBar {
+        DTabBar {
             id: settingsTabBar
             width: Math.min(parent.width, 560)
             height: 45
@@ -560,7 +561,7 @@ PluginSettings {
                         anchors.verticalCenter: parent.verticalCenter
                     }
 
-                    DankSlider {
+                    DSlider {
                         id: dimmingSlider
                         width: parent.width - 160 - Theme.spacingM - dimmingValue.width - Theme.spacingM
                         minimum: 0
@@ -688,7 +689,7 @@ PluginSettings {
                             Layout.fillWidth: true
                         }
 
-                        DankActionButton {
+                        DActionButton {
                             width: 26
                             height: 26
                             iconName: "keyboard_arrow_up"
@@ -701,7 +702,7 @@ PluginSettings {
                             }
                         }
 
-                        DankActionButton {
+                        DActionButton {
                             width: 26
                             height: 26
                             iconName: "keyboard_arrow_down"
@@ -763,7 +764,7 @@ PluginSettings {
                         anchors.verticalCenter: parent.verticalCenter
                     }
 
-                    DankSlider {
+                    DSlider {
                         id: pinnedOpacitySlider
                         width: parent.width - 160 - Theme.spacingM - pinnedOpacityValue.width - Theme.spacingM
                         minimum: 20
@@ -816,7 +817,7 @@ PluginSettings {
                         anchors.verticalCenter: parent.verticalCenter
                     }
 
-                    DankSlider {
+                    DSlider {
                         id: clipboardOpacitySlider
                         width: parent.width - 160 - Theme.spacingM - clipboardOpacityValue.width - Theme.spacingM
                         minimum: 20
@@ -1051,7 +1052,7 @@ PluginSettings {
                         anchors.verticalCenter: parent.verticalCenter
                     }
 
-                    DankSlider {
+                    DSlider {
                         id: textLimitSlider
                         width: parent.width - 160 - Theme.spacingM - textLimitValue.width - Theme.spacingM
                         minimum: 1
@@ -1112,7 +1113,7 @@ PluginSettings {
                         anchors.verticalCenter: parent.verticalCenter
                     }
 
-                    DankSlider {
+                    DSlider {
                         id: imageLimitSlider
                         width: parent.width - 160 - Theme.spacingM - imageLimitValue.width - Theme.spacingM
                         minimum: 5
@@ -1229,7 +1230,7 @@ PluginSettings {
                         anchors.verticalCenter: parent.verticalCenter
                     }
 
-                    DankSlider {
+                    DSlider {
                         id: autoPasteDelaySlider
                         width: parent.width - 160 - Theme.spacingM - autoPasteDelayValue.width - Theme.spacingM
                         minimum: 100
@@ -1328,7 +1329,7 @@ PluginSettings {
                     height: 24
                     spacing: Theme.spacingM
 
-                    DankSlider {
+                    DSlider {
                         id: decodeLimitSlider
                         width: parent.width - 90
                         minimum: 100
@@ -1405,7 +1406,7 @@ PluginSettings {
                     color: Theme.surfaceText
                 }
 
-                DankTextField {
+                DTextField {
                     id: dataPathInput
                     width: parent.width
                     placeholderText: (Quickshell.env("XDG_CONFIG_HOME") || (Quickshell.env("HOME") + "/.config")) + "/dms-clipboardPlus"
@@ -1432,7 +1433,7 @@ PluginSettings {
                     color: Theme.surfaceText
                 }
 
-                DankTextField {
+                DTextField {
                     id: exportPathInput
                     width: parent.width
                     placeholderText: Quickshell.env("HOME") + "/Documents"

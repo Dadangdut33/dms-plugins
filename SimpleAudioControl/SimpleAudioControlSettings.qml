@@ -5,6 +5,7 @@ import qs.Common
 import qs.Modules.Plugins
 import qs.Services
 import qs.Widgets
+import qs.DCommon.Widgets
 
 PluginSettings {
     id: root
@@ -225,7 +226,7 @@ PluginSettings {
                         anchors.verticalCenter: parent.verticalCenter
                     }
 
-                    DankSlider {
+                    DSlider {
                         id: tabRadiusSlider
                         width: parent.width - 180 - Theme.spacingM - tabRadiusValue.width - Theme.spacingM
                         minimum: 0
@@ -310,7 +311,7 @@ PluginSettings {
                         anchors.verticalCenter: parent.verticalCenter
                     }
 
-                    DankSlider {
+                    DSlider {
                         id: speakerStepSlider
                         width: parent.width - 180 - Theme.spacingM - speakerStepValue.width - Theme.spacingM
                         minimum: 1
@@ -372,7 +373,7 @@ PluginSettings {
                         anchors.verticalCenter: parent.verticalCenter
                     }
 
-                    DankSlider {
+                    DSlider {
                         id: micStepSlider
                         width: parent.width - 180 - Theme.spacingM - micStepValue.width - Theme.spacingM
                         minimum: 1
@@ -434,7 +435,7 @@ PluginSettings {
                         anchors.verticalCenter: parent.verticalCenter
                     }
 
-                    DankSlider {
+                    DSlider {
                         id: maxVolumeSlider
                         width: parent.width - 180 - Theme.spacingM - maxVolumeValue.width - Theme.spacingM
                         minimum: 100
@@ -490,7 +491,7 @@ PluginSettings {
             Row {
                 spacing: Theme.spacingM
 
-                DankIcon {
+                DIcon {
                     name: "info"
                     size: Theme.iconSize
                     color: Theme.primary

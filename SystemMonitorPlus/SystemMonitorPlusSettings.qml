@@ -6,6 +6,7 @@ import qs.Common
 import qs.Modules.Plugins
 import qs.Services
 import qs.Widgets
+import qs.DCommon.Widgets
 
 PluginSettings {
     id: root
@@ -539,7 +540,7 @@ PluginSettings {
             }
         }
 
-        DankToggle {
+        DToggle {
             id: toggle
             anchors.verticalCenter: parent.verticalCenter
             checked: inlineToggleSetting.value
@@ -601,7 +602,7 @@ PluginSettings {
             return map;
         }
 
-        DankDropdown {
+        DDropdown {
             width: inlineSelectionSetting.width
             text: inlineSelectionSetting.label
             description: inlineSelectionSetting.description
@@ -655,7 +656,7 @@ PluginSettings {
             wrapMode: Text.WordWrap
         }
 
-        DankSlider {
+        DSlider {
             width: inlineSliderSetting.width
             value: inlineSliderSetting.value
             minimum: inlineSliderSetting.minimum
@@ -715,7 +716,7 @@ PluginSettings {
             wrapMode: Text.WordWrap
         }
 
-        DankTextField {
+        DTextField {
             id: textField
             width: inlineStringSetting.width
             text: inlineStringSetting.value
@@ -789,7 +790,7 @@ PluginSettings {
             width: parent.width
             spacing: Theme.spacingS
 
-            DankIconPicker {
+            DIconPicker {
                 id: iconPicker
                 width: Math.max(220, parent.width - 36 - Theme.spacingS)
 
@@ -800,7 +801,7 @@ PluginSettings {
                 }
             }
 
-            DankActionButton {
+            DActionButton {
                 width: 32
                 height: 32
                 iconName: "restart_alt"
@@ -810,7 +811,7 @@ PluginSettings {
             }
         }
 
-        DankTextField {
+        DTextField {
             id: manualField
             width: parent.width
             text: inlineIconSetting.value
@@ -1139,7 +1140,7 @@ PluginSettings {
         width: parent.width
         height: 45 + Theme.spacingM
 
-        DankTabBar {
+        DTabBar {
             id: settingsTabBar
             width: Math.min(parent.width, 620)
             height: 45
@@ -1211,7 +1212,7 @@ PluginSettings {
                 readonly property string resourceKey: model.key
                 readonly property int delegateIndex: index
 
-                DankToggle {
+                DToggle {
                     checked: root.loadValue(resourceKey + "Enabled", resourceKey === "cpuUsage")
                     onToggled: isChecked => root.saveValue(resourceKey + "Enabled", isChecked)
                 }
@@ -1227,7 +1228,7 @@ PluginSettings {
                     Layout.fillWidth: true
                 }
 
-                DankActionButton {
+                DActionButton {
                     width: 26
                     height: 26
                     iconName: "keyboard_arrow_up"
@@ -1237,7 +1238,7 @@ PluginSettings {
                     onClicked: root.moveResourceOrderItem(delegateIndex, delegateIndex - 1)
                 }
 
-                DankActionButton {
+                DActionButton {
                     width: 26
                     height: 26
                     iconName: "keyboard_arrow_down"

@@ -7,6 +7,7 @@ import qs.Common
 import qs.Services
 import qs.Widgets
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 
 PluginComponent {
     id: root
@@ -326,7 +327,7 @@ PluginComponent {
                 id: hBarRow
                 spacing: Theme.spacingXS
 
-                DankIcon {
+                DIcon {
                     name: root.speakerIconName()
                     size: root.iconSize
                     color: root.sinkMuted ? Theme.surfaceVariantText : root.themeColorFromKey(root.speakerIconColorKey, Theme.primary)
@@ -343,7 +344,7 @@ PluginComponent {
                     visible: root.showSpeaker && root.showSpeakerValue
                 }
 
-                DankIcon {
+                DIcon {
                     name: root.micIconName()
                     size: root.iconSize
                     color: root.sourceMuted ? Theme.surfaceVariantText : root.themeColorFromKey(root.micIconColorKey, Theme.primary)
@@ -396,7 +397,7 @@ PluginComponent {
                 id: vBarCol
                 spacing: Theme.spacingXS
 
-                DankIcon {
+                DIcon {
                     name: root.speakerIconName()
                     size: root.iconSize
                     color: root.sinkMuted ? Theme.surfaceVariantText : root.themeColorFromKey(root.speakerIconColorKey, Theme.primary)
@@ -413,7 +414,7 @@ PluginComponent {
                     visible: root.showSpeaker && root.showSpeakerValue
                 }
 
-                DankIcon {
+                DIcon {
                     name: root.micIconName()
                     size: root.iconSize
                     color: root.sourceMuted ? Theme.surfaceVariantText : root.themeColorFromKey(root.micIconColorKey, Theme.primary)
@@ -587,7 +588,7 @@ PluginComponent {
                             spacing: Theme.spacingS
                             height: 20
 
-                            DankIcon {
+                            DIcon {
                                 name: root.speakerIconNameOffOrNo()
                                 size: 18
                                 color: Theme.primary
@@ -670,7 +671,7 @@ PluginComponent {
                                 color: outputMuteArea.containsMouse ? Theme.surfaceContainerHighest : "transparent"
                                 anchors.verticalCenter: parent.verticalCenter
 
-                                DankIcon {
+                                DIcon {
                                     anchors.centerIn: parent
                                     name: root.speakerIconName()
                                     size: 18
@@ -707,7 +708,7 @@ PluginComponent {
                             spacing: Theme.spacingS
                             height: 20
 
-                            DankIcon {
+                            DIcon {
                                 name: root.micIconName()
                                 size: 18
                                 color: Theme.primary
@@ -790,7 +791,7 @@ PluginComponent {
                                 color: inputMuteArea.containsMouse ? Theme.surfaceContainerHighest : "transparent"
                                 anchors.verticalCenter: parent.verticalCenter
 
-                                DankIcon {
+                                DIcon {
                                     anchors.centerIn: parent
                                     name: root.micIconName()
                                     size: 18
@@ -879,7 +880,7 @@ PluginComponent {
                                             height: 24
                                             width: parent.width
 
-                                            // Try real app icon first, fall back to DankIcon
+                                            // Try real app icon first, fall back to DIcon
                                             Item {
                                                 width: 20
                                                 height: 20
@@ -895,7 +896,7 @@ PluginComponent {
                                                     smooth: true
                                                 }
 
-                                                DankIcon {
+                                                DIcon {
                                                     anchors.fill: parent
                                                     name: root.getStreamFallbackIcon(modelData)
                                                     size: 20
@@ -925,7 +926,7 @@ PluginComponent {
                                                 anchors.right: parent.right
                                                 anchors.verticalCenter: parent.verticalCenter
 
-                                                DankActionButton {
+                                                DActionButton {
                                                     id: streamScrollBtn
                                                     width: 28 * streamItem.controlsProgress
                                                     height: 28
@@ -1024,7 +1025,7 @@ PluginComponent {
                                                     }
                                                 }
 
-                                                DankActionButton {
+                                                DActionButton {
                                                     id: streamResetBtn
                                                     width: 28 * streamItem.controlsProgress
                                                     height: 28
@@ -1049,7 +1050,7 @@ PluginComponent {
                                                     radius: 14
                                                     color: streamExpandArea.containsMouse ? Theme.surfaceContainerHighest : "transparent"
 
-                                                    DankIcon {
+                                                    DIcon {
                                                         anchors.centerIn: parent
                                                         name: streamItem.expanded ? "chevron_left" : "chevron_right"
                                                         size: 18
@@ -1094,7 +1095,7 @@ PluginComponent {
                                                     radius: 14
                                                     color: streamMuteArea.containsMouse ? Theme.surfaceContainerHighest : "transparent"
 
-                                                    DankIcon {
+                                                    DIcon {
                                                         anchors.centerIn: parent
                                                         name: modelData.audio?.muted ? "volume_off" : "volume_up"
                                                         size: 18
@@ -1207,7 +1208,7 @@ PluginComponent {
                             spacing: Theme.spacingS
                             height: 20
 
-                            DankIcon {
+                            DIcon {
                                 name: "volume_up"
                                 size: 18
                                 color: Theme.primary
@@ -1289,7 +1290,7 @@ PluginComponent {
                             spacing: Theme.spacingS
                             height: 20
 
-                            DankIcon {
+                            DIcon {
                                 name: "mic"
                                 size: 18
                                 color: Theme.primary

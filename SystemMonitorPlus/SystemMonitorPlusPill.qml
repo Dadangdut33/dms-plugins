@@ -1,6 +1,7 @@
 import QtQuick
 import qs.Common
 import qs.Widgets
+import qs.DCommon.Widgets
 
 Item {
     id: root
@@ -113,7 +114,7 @@ Item {
         onAccentColorChanged: gaugeCanvas.requestPaint()
         onTrackColorChanged: gaugeCanvas.requestPaint()
 
-        DankIcon {
+        DIcon {
             visible: parent.iconVisible
             anchors.centerIn: parent
             name: pluginRoot.iconNameFor(parent.resourceKey)
@@ -178,7 +179,7 @@ Item {
                     spacing: Theme.spacingXS / 2
                     anchors.centerIn: parent
 
-                    DankIcon {
+                    DIcon {
                         visible: pluginRoot.showIconFor(horizontalMetric.resourceKey)
                         anchors.horizontalCenter: parent.horizontalCenter
                         name: pluginRoot.iconNameFor(horizontalMetric.resourceKey)
@@ -257,7 +258,7 @@ Item {
                 anchors.horizontalCenter: parent.horizontalCenter
                 spacing: Theme.spacingXS / 2
 
-                DankIcon {
+                DIcon {
                     visible: pluginRoot.showIconFor(verticalMetric.resourceKey, true) && !pluginRoot.hideNetworkDirectionArrows(verticalMetric.resourceKey)
                     anchors.horizontalCenter: parent.horizontalCenter
                     name: pluginRoot.iconNameFor(verticalMetric.resourceKey)
